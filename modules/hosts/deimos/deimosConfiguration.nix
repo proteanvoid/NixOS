@@ -8,14 +8,14 @@
       ];
 
       # Use the systemd-boot EFI boot loader.
-      boot.loader.systemd-boot.enable = true;
-      boot.loader.efi.canTouchEfiVariables = true;
+    # boot.loader.systemd-boot.enable = true;
+    # boot.loader.efi.canTouchEfiVariables = true;
 
-      # Use latest kernel.
-      boot.kernelPackages = pkgs.linuxPackages_latest;
+    # Use latest kernel.
+    # boot.kernelPackages = pkgs.linuxPackages_latest;
 
-      boot.initrd.luks.devices."luks-a85419f7-8809-4330-9adf-494ce69e04e3".device = "/dev/disk/by-uuid/a85419f7-8809-4330-9adf-494ce69e04e3";
-      networking.hostName = "deimos"; # Define your hostname.
+      # boot.initrd.luks.devices."luks-a85419f7-8809-4330-9adf-494ce69e04e3".device = "/dev/disk/by-uuid/a85419f7-8809-4330-9adf-494ce69e04e3";
+      # networking.hostName = "deimos"; # Define your hostname.
       # networking.wireless.enable = true;  # Enables wireless support via wpa_supplicant.
 
       # Configure network proxy if necessary
@@ -23,7 +23,7 @@
       # networking.proxy.noProxy = "127.0.0.1,localhost,internal.domain";
 
       # Enable networking
-      networking.networkmanager.enable = true;
+      # networking.networkmanager.enable = true;
 
       # Set your time zone.
       time.timeZone = "America/New_York";
@@ -68,10 +68,10 @@
       # List packages installed in system profile.
       # You can use https://search.nixos.org/ to find more packages (and options).
       environment.systemPackages = with pkgs; [
-        wget
-        git
-        curl
-        foot
+      #   wget
+      #   git
+      #   curl
+      #   foot
         rofi
         fastfetch
         brave
@@ -79,7 +79,6 @@
         xdg-desktop-portal
         xdg-desktop-portal-wlr
         kdePackages.xdg-desktop-portal-kde
-        # brave
       ];
 
 
@@ -112,8 +111,8 @@
       # services.openssh.enable = true;
 
       # Open ports in the firewall.
-      networking.firewall.allowedTCPPorts = [ 24800 ];
-      networking.firewall.allowedUDPPorts = [ 24800 ];
+      # networking.firewall.allowedTCPPorts = [ 24800 ];
+      # networking.firewall.allowedUDPPorts = [ 24800 ];
       # Or disable the firewall altogether.
       # networking.firewall.enable = false;
 
